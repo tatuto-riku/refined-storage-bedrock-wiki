@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Troubleshooting - Refined Storage for Bedrock Wiki</title><link rel="stylesheet" href="../assets/style.css"><link rel="icon" href="../assets/icons/refinedstorage__controller.png">
+<link rel="alternate" hreflang="ja" href="../faq.html"><script>(function(){var k="rswiki-lang",c=null;try{c=localStorage.getItem(k)}catch(e){}
+if(!c)c=/^ja/i.test(navigator.language||"")?"ja":"en";if(c!=="en"){var a=document.querySelector('link[rel=alternate][hreflang="ja"]');if(a)location.replace(a.href+location.hash)}})();
+function rsLang(l){try{localStorage.setItem("rswiki-lang",l)}catch(e){}}</script>
+</head><body><button class="menu" onclick="document.body.classList.toggle('open')" aria-label="Menu">☰</button>
+<nav class="side"><a class="brand" href="index.html"><img class="brand-ic" src="../assets/icons/refinedstorage__controller.png" alt="" loading="lazy"><span>Refined Storage<br><small>for Bedrock Wiki</small></span></a><ul><li><a href="index.html">Home</a></li><li><a href="getting-started.html">Getting started</a></li><li><a href="basics.html">Basics and terms</a></li><li><a href="network.html">Network basics</a></li><li><a href="storage.html">Storage</a></li><li><a href="grids.html">Grids</a></li><li><a href="io.html">Import / export</a></li><li><a href="upgrades.html">Upgrades</a></li><li><a href="autocrafting.html">Autocrafting</a></li><li><a href="wireless.html">Wireless / long range</a></li><li><a href="security.html">Security</a></li><li><a href="tools.html">Tools</a></li><li><a href="examples.html">Examples</a></li><li class="cur"><a href="faq.html">Troubleshooting</a></li><li><a href="materials.html">Materials</a></li><li><a href="recipes.html">All recipes</a></li><li><a href="differences.html">Differences from RS2</a></li><li><a href="commands.html">Commands</a></li><li><a href="credits.html">Credits</a></li></ul><div class="lang-switch"><a href="../faq.html" hreflang="ja" onclick="rsLang('ja')">日本語</a></div></nav><main><h1>Troubleshooting</h1><p class="lead">Things to check when something does not work.</p><div class="toc"><a href="#inactive">Devices do nothing / the Grid is dark</a><a href="#full">Items will not go in</a><a href="#io">Importer or Exporter does nothing</a><a href="#autocraft">Autocrafting does not start or stops</a><a href="#wireless">The Wireless Grid shows &quot;off&quot;</a><a href="#security">A screen will not open / nothing can be done</a></div><section id="inactive"><h2>Devices do nothing / the Grid is dark</h2><ul>
+                    <li><b>No Controller connected</b>: a network needs a Controller. Check that the cable is not broken somewhere.</li>
+                    <li><b>Different cable colors</b>: cables and devices of different colors (other than light blue) do not connect (<a href="network.html#cable">Cable</a>).</li>
+                    <li><b>Redstone mode</b>: a Controller or device set to "High" or "Low" stops depending on the signal.</li>
+                    <li><b>Behind a Relay</b>: a <a class="item" href="network.html#relay"><img class="ic" src="../assets/icons/refinedstorage__relay.png" alt="" loading="lazy"><span>Relay</span></a> cuts off its output side when it gets a signal.</li>
+                    <li>"The storage network is not active." means one of the above.</li>
+                </ul></section><section id="full"><h2>Items will not go in</h2><ul>
+                    <li><b>"Storage is full."</b>: not enough disk space. Add disks or use bigger ones.</li>
+                    <li><b>Filters and access mode</b>: a Disk Drive or External Storage with an "Allowlist" filter or the access mode "Extract only" will not take items.</li>
+                    <li><b>"There is no room for this item in the network."</b>: no storage accepts special items such as beds, banners or maps (filters and the like refuse them).</li>
+                    <li><b>No disks</b>: check that the Disk Drive has disks in it.</li>
+                </ul></section><section id="io"><h2>Importer or Exporter does nothing</h2><ul>
+                    <li><b>Facing</b>: it faces the block you clicked when placing it. Place it again by clicking the chest, or turn it with a <a class="item" href="tools.html#wrench"><img class="ic" src="../assets/icons/refinedstorage__wrench.png" alt="" loading="lazy"><span>Wrench</span></a>.</li>
+                    <li><b>Exporter filter</b>: an Exporter only sends the items in its filter. Empty, it does nothing.</li>
+                    <li><b>Importer filter</b>: empty in "Allowlist" mode, it takes nothing.</li>
+                    <li><b>Furnaces</b>: results come out of the bottom, ingredients go in the top and fuel in the side.</li>
+                </ul></section><section id="autocraft"><h2>Autocrafting does not start or stops</h2><ul>
+                    <li><b>Not listed in the Grid</b>: check that the pattern is in an Autocrafter and that the Autocrafter is connected to the network.</li>
+                    <li><b>Start cannot be pressed</b>: the preview has red (missing) materials. Add them, or add patterns for them too.</li>
+                    <li><b>A processing pattern never finishes</b>: the furnace's results are not coming back to storage. Put an Importer under the furnace.</li>
+                    <li><b>Where is it stuck</b>: select the order in an <a class="item" href="autocrafting.html#autocrafting_monitor"><img class="ic" src="../assets/icons/refinedstorage__autocrafting_monitor.png" alt="" loading="lazy"><span>Autocrafting Monitor</span></a>; error icons show the cause (not accepted, not found, locked).</li>
+                </ul></section><section id="wireless"><h2>The Wireless Grid shows &quot;off&quot;</h2><ul>
+                    <li>Check that you bound the Wireless Grid by <b>sneak + using</b> it on a device of the network.</li>
+                    <li>It does not work outside a <a class="item" href="wireless.html#wireless_transmitter"><img class="ic" src="../assets/icons/refinedstorage__wireless_transmitter.png" alt="" loading="lazy"><span>Wireless Transmitter</span></a>'s range (16 blocks at first). Range Upgrades extend it.</li>
+                    <li>Check that the transmitter is connected to the network (placed on a Controller or similar by clicking that block).</li>
+                </ul></section><section id="security"><h2>A screen will not open / nothing can be done</h2><ul>
+                    <li>"Someone is using this. Close the screen first.": another player has the same screen open.</li>
+                    <li>In a network with a <a class="item" href="security.html#security_manager"><img class="ic" src="../assets/icons/refinedstorage__security_manager.png" alt="" loading="lazy"><span>Security Manager</span></a>, only what your security card allows is possible. Ask the player who placed the manager.</li>
+                </ul></section><footer>This site is generated from the add-on's files.
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</footer></main></body></html>

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RS2 との違い - Refined Storage for Bedrock Wiki</title><link rel="stylesheet" href="assets/style.css"><link rel="icon" href="assets/icons/refinedstorage__controller.png">
+<link rel="alternate" hreflang="en" href="en/differences.html"><script>(function(){var k="rswiki-lang",c=null;try{c=localStorage.getItem(k)}catch(e){}
+if(!c)c=/^ja/i.test(navigator.language||"")?"ja":"en";if(c!=="ja"){var a=document.querySelector('link[rel=alternate][hreflang="en"]');if(a)location.replace(a.href+location.hash)}})();
+function rsLang(l){try{localStorage.setItem("rswiki-lang",l)}catch(e){}}</script>
+</head><body><button class="menu" onclick="document.body.classList.toggle('open')" aria-label="メニュー">☰</button>
+<nav class="side"><a class="brand" href="index.html"><img class="brand-ic" src="assets/icons/refinedstorage__controller.png" alt="" loading="lazy"><span>Refined Storage<br><small>for Bedrock Wiki</small></span></a><ul><li><a href="index.html">トップ</a></li><li><a href="getting-started.html">はじめかた</a></li><li><a href="basics.html">基本操作と用語</a></li><li><a href="network.html">ネットワークの基本</a></li><li><a href="storage.html">ストレージ</a></li><li><a href="grids.html">グリッド</a></li><li><a href="io.html">搬入・搬出</a></li><li><a href="upgrades.html">アップグレード</a></li><li><a href="autocrafting.html">オートクラフト</a></li><li><a href="wireless.html">無線・遠距離</a></li><li><a href="security.html">セキュリティー</a></li><li><a href="tools.html">道具</a></li><li><a href="examples.html">使い方の例</a></li><li><a href="faq.html">困ったとき</a></li><li><a href="materials.html">素材</a></li><li><a href="recipes.html">レシピ一覧</a></li><li class="cur"><a href="differences.html">RS2 との違い</a></li><li><a href="commands.html">コマンド</a></li><li><a href="credits.html">クレジット</a></li></ul><div class="lang-switch"><a href="en/differences.html" hreflang="en" onclick="rsLang('en')">English</a></div></nav><main><h1>RS2 との違い</h1><p class="lead">統合版の仕組みに合わせて、原作（Java 版 RS2）から変えている点です。</p><div class="toc"><a href="#general">全体</a><a href="#autocrafting">オートクラフト</a><a href="#additions">このアドオン独自の追加</a></div><section id="general"><h2>全体</h2><ul>
+                    <li>エネルギーは消費しません。コントローラーは必要（コマンドで不要にもできる）。無線のアイテムにもエネルギーはありません。</li>
+                    <li>液体（流体ストレージ）はありません。</li>
+                    <li>文字の入力（ネットワーク検索・管理機の検索）は、画面を閉じてから出るフォームで行います。</li>
+                    <li>コントローラーなどの光る部分は、テクスチャに明るい色を焼き込んでいます。</li>
+                    <li>グリッドの並び順・ページは、同じグリッドを見ている全員で共通です。</li>
+                    <li>作業台での色替えレシピはありません（スニーク+染料で色替え）。</li>
+                    <li>無線グリッドなどのバインドはスニーク+使う。キー割り当てで開く機能はありません。</li>
+                </ul></section><section id="autocrafting"><h2>オートクラフト</h2><ul>
+                    <li>プレビューのツリー表示・複数リクエストはありません。一覧はページ送り。</li>
+                    <li>オートクラフトモニターの一覧はページ送り。</li>
+                    <li>パターングリッドの処理の枠は各 78（RS2 は 81）。代替画面のタグ検索はなく、タグ名は ID のまま。</li>
+                    <li>オートクラフター管理機は、向き先がどのブロックでもその名前でまとまります（石切台・鍛冶台など）。</li>
+                    <li>オートクラフターを壊すと、タスクが持っていた物はネットワークへ戻ります。名前の変更はできません。</li>
+                </ul></section><section id="additions"><h2>このアドオン独自の追加</h2><ul>
+                    <li><a class="item" href="upgrades.html#infinite_range_upgrade"><img class="ic" src="assets/icons/refinedstorage__infinite_range_upgrade.png" alt="" loading="lazy"><span>無限レンジアップグレード</span></a>・<a class="item" href="upgrades.html#dimensional_range_upgrade"><img class="ic" src="assets/icons/refinedstorage__dimensional_range_upgrade.png" alt="" loading="lazy"><span>次元レンジアップグレード</span></a> と、ティッキングエリアでの読み込み。</li>
+                    <li><a class="item" href="wireless.html#wireless_crafting_grid"><img class="ic" src="assets/icons/refinedstorage__wireless_crafting_grid.png" alt="" loading="lazy"><span>無線クラフトグリッド</span></a>（RS2 の追加 MOD「Quartz Arsenal」より）。</li>
+                </ul></section><footer>このサイトはアドオンのファイルから生成されています。
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</footer></main></body></html>

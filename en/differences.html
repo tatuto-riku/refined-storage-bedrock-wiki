@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Differences from RS2 - Refined Storage for Bedrock Wiki</title><link rel="stylesheet" href="../assets/style.css"><link rel="icon" href="../assets/icons/refinedstorage__controller.png">
+<link rel="alternate" hreflang="ja" href="../differences.html"><script>(function(){var k="rswiki-lang",c=null;try{c=localStorage.getItem(k)}catch(e){}
+if(!c)c=/^ja/i.test(navigator.language||"")?"ja":"en";if(c!=="en"){var a=document.querySelector('link[rel=alternate][hreflang="ja"]');if(a)location.replace(a.href+location.hash)}})();
+function rsLang(l){try{localStorage.setItem("rswiki-lang",l)}catch(e){}}</script>
+</head><body><button class="menu" onclick="document.body.classList.toggle('open')" aria-label="Menu">☰</button>
+<nav class="side"><a class="brand" href="index.html"><img class="brand-ic" src="../assets/icons/refinedstorage__controller.png" alt="" loading="lazy"><span>Refined Storage<br><small>for Bedrock Wiki</small></span></a><ul><li><a href="index.html">Home</a></li><li><a href="getting-started.html">Getting started</a></li><li><a href="basics.html">Basics and terms</a></li><li><a href="network.html">Network basics</a></li><li><a href="storage.html">Storage</a></li><li><a href="grids.html">Grids</a></li><li><a href="io.html">Import / export</a></li><li><a href="upgrades.html">Upgrades</a></li><li><a href="autocrafting.html">Autocrafting</a></li><li><a href="wireless.html">Wireless / long range</a></li><li><a href="security.html">Security</a></li><li><a href="tools.html">Tools</a></li><li><a href="examples.html">Examples</a></li><li><a href="faq.html">Troubleshooting</a></li><li><a href="materials.html">Materials</a></li><li><a href="recipes.html">All recipes</a></li><li class="cur"><a href="differences.html">Differences from RS2</a></li><li><a href="commands.html">Commands</a></li><li><a href="credits.html">Credits</a></li></ul><div class="lang-switch"><a href="../differences.html" hreflang="ja" onclick="rsLang('ja')">日本語</a></div></nav><main><h1>Differences from RS2</h1><p class="lead">What differs from the original (RS2 for Java Edition) to fit how Bedrock Edition works.</p><div class="toc"><a href="#general">General</a><a href="#autocrafting">Autocrafting</a><a href="#additions">Added by this add-on</a></div><section id="general"><h2>General</h2><ul>
+                    <li>No energy is used. A Controller is still needed (a command can turn that off). Wireless items have no energy either.</li>
+                    <li>No fluids (fluid storage).</li>
+                    <li>Typing text (network search, the manager's search) happens in a form that opens after the screen closes.</li>
+                    <li>Glowing parts such as the Controller's have brighter colors baked into their textures.</li>
+                    <li>A Grid's sorting and page are shared by everyone looking at the same Grid.</li>
+                    <li>No recoloring recipes at the crafting table (sneak + use a dye instead).</li>
+                    <li>Wireless Grids and the like are bound with sneak + use. There are no keybindings to open them.</li>
+                </ul></section><section id="autocrafting"><h2>Autocrafting</h2><ul>
+                    <li>The preview has no tree view and no multiple requests. The list has pages.</li>
+                    <li>The Autocrafting Monitor's list has pages.</li>
+                    <li>The Pattern Grid's processing slots are 78 each (81 in RS2). The alternatives screen has no tag search and shows tag IDs.</li>
+                    <li>The Autocrafter Manager groups Autocrafters by the name of whatever block they point at (stonecutter, smithing table and so on).</li>
+                    <li>Breaking an Autocrafter returns what its tasks held to the network. It cannot be renamed.</li>
+                </ul></section><section id="additions"><h2>Added by this add-on</h2><ul>
+                    <li>The <a class="item" href="upgrades.html#infinite_range_upgrade"><img class="ic" src="../assets/icons/refinedstorage__infinite_range_upgrade.png" alt="" loading="lazy"><span>Infinite Range Upgrade</span></a> and <a class="item" href="upgrades.html#dimensional_range_upgrade"><img class="ic" src="../assets/icons/refinedstorage__dimensional_range_upgrade.png" alt="" loading="lazy"><span>Dimensional Range Upgrade</span></a>, with loading by ticking areas.</li>
+                    <li>The <a class="item" href="wireless.html#wireless_crafting_grid"><img class="ic" src="../assets/icons/refinedstorage__wireless_crafting_grid.png" alt="" loading="lazy"><span>Wireless Crafting Grid</span></a> (from the RS2 addon "Quartz Arsenal").</li>
+                </ul></section><footer>This site is generated from the add-on's files.
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</footer></main></body></html>

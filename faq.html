@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>困ったとき - Refined Storage for Bedrock Wiki</title><link rel="stylesheet" href="assets/style.css"><link rel="icon" href="assets/icons/refinedstorage__controller.png">
+<link rel="alternate" hreflang="en" href="en/faq.html"><script>(function(){var k="rswiki-lang",c=null;try{c=localStorage.getItem(k)}catch(e){}
+if(!c)c=/^ja/i.test(navigator.language||"")?"ja":"en";if(c!=="ja"){var a=document.querySelector('link[rel=alternate][hreflang="en"]');if(a)location.replace(a.href+location.hash)}})();
+function rsLang(l){try{localStorage.setItem("rswiki-lang",l)}catch(e){}}</script>
+</head><body><button class="menu" onclick="document.body.classList.toggle('open')" aria-label="メニュー">☰</button>
+<nav class="side"><a class="brand" href="index.html"><img class="brand-ic" src="assets/icons/refinedstorage__controller.png" alt="" loading="lazy"><span>Refined Storage<br><small>for Bedrock Wiki</small></span></a><ul><li><a href="index.html">トップ</a></li><li><a href="getting-started.html">はじめかた</a></li><li><a href="basics.html">基本操作と用語</a></li><li><a href="network.html">ネットワークの基本</a></li><li><a href="storage.html">ストレージ</a></li><li><a href="grids.html">グリッド</a></li><li><a href="io.html">搬入・搬出</a></li><li><a href="upgrades.html">アップグレード</a></li><li><a href="autocrafting.html">オートクラフト</a></li><li><a href="wireless.html">無線・遠距離</a></li><li><a href="security.html">セキュリティー</a></li><li><a href="tools.html">道具</a></li><li><a href="examples.html">使い方の例</a></li><li class="cur"><a href="faq.html">困ったとき</a></li><li><a href="materials.html">素材</a></li><li><a href="recipes.html">レシピ一覧</a></li><li><a href="differences.html">RS2 との違い</a></li><li><a href="commands.html">コマンド</a></li><li><a href="credits.html">クレジット</a></li></ul><div class="lang-switch"><a href="en/faq.html" hreflang="en" onclick="rsLang('en')">English</a></div></nav><main><h1>困ったとき</h1><p class="lead">うまく動かないときに確かめることです。</p><div class="toc"><a href="#inactive">機械が動かない・グリッドが暗い</a><a href="#full">アイテムがしまえない</a><a href="#io">インポーター・エクスポーターが動かない</a><a href="#autocraft">オートクラフトが始まらない・止まる</a><a href="#wireless">無線グリッドが「オフ」になる</a><a href="#security">画面が開けない・何もできない</a></div><section id="inactive"><h2>機械が動かない・グリッドが暗い</h2><ul>
+                    <li><b>コントローラーがつながっていない</b>: ネットワークにコントローラーが必要です。ケーブルが途切れていないか確かめてください。</li>
+                    <li><b>ケーブルの色が違う</b>: 違う色（空色以外）のケーブル・機械はつながりません（<a href="network.html#cable">ケーブル</a>）。</li>
+                    <li><b>レッドストーンモード</b>: コントローラーや機械のレッドストーンモードが「高」「低」になっていると、信号の状態によって止まります。</li>
+                    <li><b>リレーの先</b>: <a class="item" href="network.html#relay"><img class="ic" src="assets/icons/refinedstorage__relay.png" alt="" loading="lazy"><span>リレー</span></a> は信号が入ると出力側を切り離します。</li>
+                    <li>「ストレージネットワークが動いていません。」と出たら、上のどれかです。</li>
+                </ul></section><section id="full"><h2>アイテムがしまえない</h2><ul>
+                    <li><b>「ストレージがいっぱいです。」</b>: ディスクの容量が足りません。ディスクを増やすか、大きいディスクにします。</li>
+                    <li><b>フィルター・アクセスモード</b>: ディスクドライブや外部ストレージのフィルターが「許可リスト」だったり、アクセスモードが「出すだけ」だったりすると入りません。</li>
+                    <li><b>「このアイテムを入れられる場所がネットワークにありません。」</b>: ベッド・旗・地図などの特殊なアイテムを入れられる倉庫がありません（フィルターなどで断られている）。</li>
+                    <li><b>ディスクがない</b>: ディスクドライブにディスクが入っているか確かめてください。</li>
+                </ul></section><section id="io"><h2>インポーター・エクスポーターが動かない</h2><ul>
+                    <li><b>向き</b>: 置くときにクリックしたブロックの方を向きます。チェストをクリックして置き直すか、<a class="item" href="tools.html#wrench"><img class="ic" src="assets/icons/refinedstorage__wrench.png" alt="" loading="lazy"><span>レンチ</span></a> で回してください。</li>
+                    <li><b>エクスポーターのフィルター</b>: エクスポーターはフィルターに置いた物だけを送ります。空だと何もしません。</li>
+                    <li><b>インポーターのフィルター</b>: 「許可リスト」で空だと、何も取り込みません。</li>
+                    <li><b>かまど</b>: 完成品はかまどの下から、材料は上から、燃料は横から出し入れします。</li>
+                </ul></section><section id="autocraft"><h2>オートクラフトが始まらない・止まる</h2><ul>
+                    <li><b>グリッドに出てこない</b>: パターンをオートクラフターに入れたか、オートクラフターがネットワークにつながっているか確かめます。</li>
+                    <li><b>スタートが押せない</b>: プレビューで赤い（不足の）材料があります。材料を補充するか、その材料のパターンも用意します。</li>
+                    <li><b>処理パターンが終わらない</b>: かまどなどの完成品が倉庫に戻っていません。かまどの下にインポーターを付けます。</li>
+                    <li><b>どこで止まっているか</b>: <a class="item" href="autocrafting.html#autocrafting_monitor"><img class="ic" src="assets/icons/refinedstorage__autocrafting_monitor.png" alt="" loading="lazy"><span>オートクラフトモニター</span></a> で注文を選ぶと、エラーアイコンで原因（機械が受け付けない・見つからない・ロック中）が分かります。</li>
+                </ul></section><section id="wireless"><h2>無線グリッドが「オフ」になる</h2><ul>
+                    <li>無線グリッドを、ネットワークの機械に<b>スニーク+使う</b>でバインドしたか確かめます。</li>
+                    <li><a class="item" href="wireless.html#wireless_transmitter"><img class="ic" src="assets/icons/refinedstorage__wireless_transmitter.png" alt="" loading="lazy"><span>無線発信器</span></a> の範囲（初期 16 ブロック）の外では使えません。レンジアップグレードで広げます。</li>
+                    <li>発信器がネットワークにつながっているか（コントローラーなどの上に、そのブロックをクリックして置いたか）確かめます。</li>
+                </ul></section><section id="security"><h2>画面が開けない・何もできない</h2><ul>
+                    <li>「誰かが使っています。先に画面を閉じてください。」: 同じ画面を他のプレイヤーが開いています。</li>
+                    <li><a class="item" href="security.html#security_manager"><img class="ic" src="assets/icons/refinedstorage__security_manager.png" alt="" loading="lazy"><span>セキュリティー管理機</span></a> があるネットワークでは、セキュリティーカードで許可されていないことはできません。管理機を置いた人に頼んでください。</li>
+                </ul></section><footer>このサイトはアドオンのファイルから生成されています。
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</footer></main></body></html>
