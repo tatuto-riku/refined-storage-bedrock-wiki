@@ -23,4 +23,10 @@ function rsLang(l){try{localStorage.setItem("rswiki-lang",l)}catch(e){}}</script
                     <li>The <a class="item" href="upgrades.html#infinite_range_upgrade"><img class="ic" src="../assets/icons/refinedstorage__infinite_range_upgrade.png" alt="" loading="lazy"><span>Infinite Range Upgrade</span></a> and <a class="item" href="upgrades.html#dimensional_range_upgrade"><img class="ic" src="../assets/icons/refinedstorage__dimensional_range_upgrade.png" alt="" loading="lazy"><span>Dimensional Range Upgrade</span></a>, with loading by ticking areas.</li>
                     <li>The <a class="item" href="wireless.html#wireless_crafting_grid"><img class="ic" src="../assets/icons/refinedstorage__wireless_crafting_grid.png" alt="" loading="lazy"><span>Wireless Crafting Grid</span></a> (from the RS2 addon "Quartz Arsenal").</li>
                 </ul></section><footer>This site is generated from the add-on's files.
-NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</footer></main></body></html>
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</footer></main><div id="mc-tip" hidden></div><script>(function(){var t=document.getElementById("mc-tip"),cur=null;
+function place(e){var x=e.clientX+14,y=e.clientY-26,w=t.offsetWidth,h=t.offsetHeight;
+if(x+w>innerWidth-4)x=e.clientX-w-10;if(y<4)y=e.clientY+18;if(y+h>innerHeight-4)y=innerHeight-h-4;t.style.left=x+"px";t.style.top=y+"px";}
+document.addEventListener("mouseover",function(e){var el=e.target.closest&&e.target.closest("[data-tip]");if(el===cur)return;cur=el;
+if(!el){t.hidden=true;return;}t.textContent="";el.getAttribute("data-tip").split("\n").forEach(function(l,i){var d=document.createElement("div");d.textContent=l;if(i)d.className="lore";t.appendChild(d);});t.hidden=false;place(e);});
+document.addEventListener("mousemove",function(e){if(cur)place(e);});
+document.addEventListener("scroll",function(){t.hidden=true;cur=null;},true);})();</script></body></html>

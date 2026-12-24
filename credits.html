@@ -11,4 +11,10 @@ function rsLang(l){try{localStorage.setItem("rswiki-lang",l)}catch(e){}}</script
                     <li>フォント: <a href="https://fonts.google.com/specimen/DotGothic16">DotGothic16</a>（SIL Open Font License 1.1、<a href="assets/fonts/OFL.txt">ライセンス</a>）。</li>
                     <li>NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</li>
                 </ul></section><footer>このサイトはアドオンのファイルから生成されています。
-NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</footer></main></body></html>
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</footer></main><div id="mc-tip" hidden></div><script>(function(){var t=document.getElementById("mc-tip"),cur=null;
+function place(e){var x=e.clientX+14,y=e.clientY-26,w=t.offsetWidth,h=t.offsetHeight;
+if(x+w>innerWidth-4)x=e.clientX-w-10;if(y<4)y=e.clientY+18;if(y+h>innerHeight-4)y=innerHeight-h-4;t.style.left=x+"px";t.style.top=y+"px";}
+document.addEventListener("mouseover",function(e){var el=e.target.closest&&e.target.closest("[data-tip]");if(el===cur)return;cur=el;
+if(!el){t.hidden=true;return;}t.textContent="";el.getAttribute("data-tip").split("\n").forEach(function(l,i){var d=document.createElement("div");d.textContent=l;if(i)d.className="lore";t.appendChild(d);});t.hidden=false;place(e);});
+document.addEventListener("mousemove",function(e){if(cur)place(e);});
+document.addEventListener("scroll",function(){t.hidden=true;cur=null;},true);})();</script></body></html>

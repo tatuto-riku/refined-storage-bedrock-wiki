@@ -122,3 +122,11 @@ dl.terms dd { margin: 2px 0 0 1.2em; }
     .lang-switch { top: 10px; right: 62px; font-size: 12px; }
     .lang-switch a, .lang-switch .on { padding: 3px 10px; }
 }
+/* Item tooltip like the game's (dark purple box, purple border, pixel font). */
+#mc-tip { position: fixed; z-index: 100; pointer-events: none; padding: 3px 8px 5px; background: rgba(16, 0, 16, 0.94);
+    border: 2px solid; border-image: linear-gradient(#5000ff, #28007f) 1; outline: 2px solid rgba(16, 0, 16, 0.94);
+    color: #fff; font-family: "DotGothic16", monospace; font-size: 16px; line-height: 1.3; white-space: nowrap; text-shadow: 2px 2px 0 #3e3e3e; }
+#mc-tip[hidden] { display: none; }
+.ui-tip { cursor: default; }
+.ui-tip:hover { background: rgba(255, 255, 255, 0.45); }
+#mc-tip .lore { color: #aaa; }

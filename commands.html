@@ -9,4 +9,10 @@ function rsLang(l){try{localStorage.setItem("rswiki-lang",l)}catch(e){}}</script
                     <tr><td><code>/refinedstorage:energy controller</code></td><td>ネットワークにコントローラーが必要（初期設定。エネルギーは減らない）</td></tr>
                     <tr><td><code>/refinedstorage:energy off</code></td><td>コントローラーなしでも動く（RS2 の <code>requireEnergy=false</code> 相当）</td></tr></table></section><section id="monitor"><h2>ストレージモニターの表示調整</h2><p>表示のアイテムの位置がずれていたら <code>/scriptevent rs:monitor_pose &lt;item|block|tool|statue&gt; &lt;px|py|pz|rx|ry|rz|s&gt; &lt;値 か ~増減&gt;</code> で調整できます
                     （<code>reset</code> で既定）。見た目の種類の判定が違う物は、手に持って <code>/scriptevent rs:monitor_kind &lt;item|block|tool|statue|auto&gt;</code>。</p></section><footer>このサイトはアドオンのファイルから生成されています。
-NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</footer></main></body></html>
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</footer></main><div id="mc-tip" hidden></div><script>(function(){var t=document.getElementById("mc-tip"),cur=null;
+function place(e){var x=e.clientX+14,y=e.clientY-26,w=t.offsetWidth,h=t.offsetHeight;
+if(x+w>innerWidth-4)x=e.clientX-w-10;if(y<4)y=e.clientY+18;if(y+h>innerHeight-4)y=innerHeight-h-4;t.style.left=x+"px";t.style.top=y+"px";}
+document.addEventListener("mouseover",function(e){var el=e.target.closest&&e.target.closest("[data-tip]");if(el===cur)return;cur=el;
+if(!el){t.hidden=true;return;}t.textContent="";el.getAttribute("data-tip").split("\n").forEach(function(l,i){var d=document.createElement("div");d.textContent=l;if(i)d.className="lore";t.appendChild(d);});t.hidden=false;place(e);});
+document.addEventListener("mousemove",function(e){if(cur)place(e);});
+document.addEventListener("scroll",function(){t.hidden=true;cur=null;},true);})();</script></body></html>
