@@ -143,3 +143,8 @@ nav.side .dl-btn { display: flex; margin: 4px 16px 12px; justify-content: center
 nav.side .dl-btn small { font-size: 11px; }
 main > section .dl-btn, main .dl-btn { font-size: 18px; }
 nav.side .dl-btn { font-size: 15px; }
+
+/* Drawings of blocks (compatibility page) */
+figure.drawing { margin: 16px 0; }
+figure.drawing img { display: block; width: 760px; max-width: 100%; height: auto; image-rendering: auto; }
+figure.drawing figcaption { color: var(--muted); font-size: 14px; margin-top: 4px; }
