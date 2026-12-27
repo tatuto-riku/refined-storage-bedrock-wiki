@@ -148,3 +148,17 @@ nav.side .dl-btn { font-size: 15px; }
 figure.drawing { margin: 16px 0; }
 figure.drawing img { display: block; width: 760px; max-width: 100%; height: auto; image-rendering: auto; }
 figure.drawing figcaption { color: var(--muted); font-size: 14px; margin-top: 4px; }
+
+/* Menu groups, the index' filter, the link to the next page, narrow screens (as on the wikis of the other add-ons) */
+nav.side li.group { padding: 14px 20px 2px; color: var(--accent2); font-size: 12px; letter-spacing: .08em; }
+nav.side li a { padding-top: 4px; padding-bottom: 4px; }
+.filter { width: 100%; max-width: 420px; padding: 8px 12px; margin-bottom: 14px; font-size: 16px; color: var(--text); background: #12141a; border: 1px solid var(--line); border-radius: 6px; }
+.filter:focus { outline: 2px solid var(--accent); }
+.item-index a[hidden] { display: none; }
+.next { text-align: right; margin-top: 24px; font-size: 17px; }
+@media (max-width: 860px) {
+    section { overflow-wrap: anywhere; }
+    .item { white-space: normal; }
+    table { display: block; overflow-x: auto; }
+    h1 { font-size: 27px; margin-top: 8px; } h2 { font-size: 21px; }
+}
