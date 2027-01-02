@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>互換性 - Refined Storage for Bedrock Wiki</title><link rel="stylesheet" href="../assets/style.css"><link rel="icon" href="../assets/icons/refinedstorage__controller.png">
+<link rel="alternate" hreflang="en" href="../compatibility.html"><script>(function(){var k="rswiki-lang",c=null;try{c=localStorage.getItem(k)}catch(e){}
+if(!c)c=/^ja\b/i.test(navigator.language||"")?"ja":"en";if(c!=="ja"){var a=document.querySelector('link[rel=alternate][hreflang="en"]');if(a)location.replace(a.href+location.hash)}})();
+function rsLang(l){try{localStorage.setItem("rswiki-lang",l)}catch(e){}}</script>
+</head><body><button class="menu" onclick="document.body.classList.toggle('open')" aria-label="メニュー">☰</button>
+<div class="lang-switch" role="group" aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span class="on" lang="ja">日本語</span><a href="../compatibility.html" hreflang="en" lang="en" onclick="rsLang('en')">English</a></div><nav class="side"><a class="brand" href="index.html"><img class="brand-ic" src="../assets/icons/refinedstorage__controller.png" alt="" loading="lazy"><span>Refined Storage<br><small>for Bedrock Wiki</small></span></a><a class="dl-btn" href="https://www.curseforge.com/minecraft-bedrock/addons/refined-storage-bedrock" target="_blank" rel="noopener">⬇ ダウンロード<small>CurseForge</small></a><ul><li><a href="index.html">トップ</a></li><li class="group">はじめに</li><li><a href="getting-started.html">はじめかた</a></li><li><a href="basics.html">基本操作と用語</a></li><li class="group">ブロックと装置</li><li><a href="network.html">ネットワークの基本</a></li><li><a href="storage.html">ストレージ</a></li><li><a href="grids.html">グリッド</a></li><li><a href="io.html">搬入・搬出</a></li><li><a href="upgrades.html">アップグレード</a></li><li><a href="autocrafting.html">オートクラフト</a></li><li><a href="wireless.html">無線・遠距離</a></li><li><a href="security.html">セキュリティー</a></li><li class="group">道具と資料</li><li><a href="tools.html">道具</a></li><li><a href="examples.html">使い方の例</a></li><li class="cur"><a href="compatibility.html">互換性</a></li><li><a href="faq.html">困ったとき</a></li><li><a href="materials.html">素材</a></li><li><a href="recipes.html">レシピ一覧</a></li><li><a href="differences.html">RS2 との違い</a></li><li><a href="commands.html">コマンド</a></li><li><a href="gallery.html">ギャラリー</a></li><li><a href="credits.html">クレジット</a></li></ul></nav><main><h1>互換性</h1><p class="lead">ほかのアドオンと同じワールドに入れて使えます: <a href="https://tatuto-riku.github.io/storage-drawers-bedrock-wiki/ja/index.html">Storage Drawers 統合版</a>（ドロワーをネットワークにつなぐ）と <a href="#utilitycraft">UtilityCraft</a>（発電機でコントローラーに充電する、機械にアイテムを出し入れする）。</p><div class="toc"><a href="#overview">つなぎ方</a><a href="#devices">つなげる機械</a><a href="#rules">鍵とアップグレード</a><a href="#limits">対応していないこと（Storage Drawers）</a><a href="#utilitycraft">UtilityCraft のエネルギー</a><a href="#utilitycraft-machines">UtilityCraft の機械</a></div><section id="overview"><h2>つなぎ方</h2><figure class="drawing"><img src="../assets/gallery/compat.png" alt="コントローラー I/O に外部ストレージを 1 つ付けた例。つながったドロワーの中身がすべてグリッドに並ぶ" loading="lazy"><figcaption>コントローラー I/O に外部ストレージを 1 つ付けた例。つながったドロワーの中身がすべてグリッドに並ぶ</figcaption></figure>
+                    <ul>
+                        <li><b>Storage Drawers 統合版 1.0.0</b> 以降と <b>Refined Storage 統合版 1.0.1</b> 以降を、同じワールドに入れてください。Storage Drawers 統合版は <a href="https://www.curseforge.com/minecraft-bedrock/addons/storage-drawers-be" target="_blank" rel="noopener">CurseForge</a> からダウンロードできます。</li>
+                        <li>ドロワーコントローラーかコントローラー I/Oにつなぐと、<b>つながったドロワー全部</b>をまとめて使えます。ドロワーに直接つなぐと、そのブロックだけを使います。</li>
+                        <li>ハーフ、圧縮、フレーム付きも含めて、すべての種類のドロワーに対応しています。</li>
+                    </ul></section><section id="devices"><h2>つなげる機械</h2><figure class="drawing"><img src="../assets/gallery/compat_devices.png" alt="左から外部ストレージ、インポーター、エクスポーター、オートクラフター。それぞれドロワーに付けた例" loading="lazy"><figcaption>左から外部ストレージ、インポーター、エクスポーター、オートクラフター。それぞれドロワーに付けた例</figcaption></figure>
+                    <p><b>しゃがみながらドロワーをクリックして置く</b>と、ドロワーの方を向きます。</p>
+                    <table><tr><th>機械</th><th>ドロワーに対する動き</th></tr>
+                        <tr><td><a class="item" href="storage.html#external_storage"><img class="ic" src="../assets/icons/refinedstorage__external_storage.png" alt="" loading="lazy"><span>外部ストレージ器</span></a></td><td>ドロワーをネットワークの倉庫にします。グリッドから出し入れできます。</td></tr>
+                        <tr><td><a class="item" href="io.html#importer"><img class="ic" src="../assets/icons/refinedstorage__importer.png" alt="" loading="lazy"><span>インポーター</span></a></td><td>ドロワーの中身をネットワークへ取り込みます。</td></tr>
+                        <tr><td><a class="item" href="io.html#exporter"><img class="ic" src="../assets/icons/refinedstorage__exporter.png" alt="" loading="lazy"><span>エクスポーター</span></a></td><td>選んだアイテムをネットワークからドロワーへ送ります。</td></tr>
+                        <tr><td><a class="item" href="autocrafting.html#autocrafter"><img class="ic" src="../assets/icons/refinedstorage__autocrafter.png" alt="" loading="lazy"><span>オートクラフター</span></a></td><td>処理パターンの材料を、向いているドロワーへ送ります。</td></tr></table></section><section id="rules"><h2>鍵とアップグレード</h2><ul>
+                        <li><b>ロック</b>した引き出しには、空でも決まったアイテムしか入りません。</li>
+                        <li><b>一時停止中</b>のドロワーは対象になりません。</li>
+                        <li><b>ヴォイドアップグレード</b>があると、入りきらない分は消えます。</li>
+                        <li><b>クリエイティブ自動販売アップグレード</b>があると、いくら取り出しても減りません。</li>
+                        <li><b>圧縮ドロワー</b>は、塊・インゴット・ブロックなど、どの形でも出し入れできます。</li>
+                        <li>エンチャントや名前、中身のあるアイテムもそのまま保たれます。</li>
+                    </ul></section><section id="limits"><h2>対応していないこと（Storage Drawers）</h2><ul>
+                        <li>枠取り台にはつながりません。</li>
+                        <li>破壊器は Storage Drawers のブロックを壊しません。</li>
+                        <li>創造器は、中身のあるドロワーと、素材を付けたフレーム付きドロワーを置きません。</li>
+                    </ul></section><section id="utilitycraft"><h2>UtilityCraft のエネルギー</h2><p><b>UtilityCraft</b>（Dorios Studios）の発電機で、コントローラーに充電できます。</p>
+                    <ol>
+                        <li>アドオンの設定でエネルギーを「<b>必要（コントローラーに充電する）</b>」にします（<a href="network.html#energy">エネルギーの設定</a>）。</li>
+                        <li>UtilityCraft の発電機（ファーネーター、ソーラーパネル、バッテリーなど）から、UtilityCraft のエネルギーケーブルをコントローラーまで引きます。</li>
+                        <li>コントローラーの画面のバーがたまれば、ネットワークが動きます。</li>
+                    </ol>
+                    <ul>
+                        <li><b>Refined Storage 統合版 1.1.0</b> 以降で使えます（UtilityCraft 3.6.3 で確認）。</li>
+                        <li>UtilityCraft のエネルギー 1 DE を 1 FE として数えます。コントローラーにたまるのは 1,000 FE までです（RS2 と同じ）。</li>
+                        <li>充電されるのはコントローラーだけです。ほかの機械はケーブルでつなぐ必要はありません。</li>
+                        <li>コントローラーを壊すと、たまっていたエネルギーはなくなります（RS2 ではアイテムに残ります）。</li>
+                        <li>UtilityCraft のアイテムの搬出入（アイテムエクスポーター・インポーター・コンジット）は、Refined Storage のブロックにはまだ対応していません。つなぐと画面の中の物を持ち出すことがあるので、つながないでください。</li>
+                    </ul></section><section id="utilitycraft-machines"><h2>UtilityCraft の機械</h2><p><a class="item" href="io.html#importer"><img class="ic" src="../assets/icons/refinedstorage__importer.png" alt="" loading="lazy"><span>インポーター</span></a>・<a class="item" href="io.html#exporter"><img class="ic" src="../assets/icons/refinedstorage__exporter.png" alt="" loading="lazy"><span>エクスポーター</span></a>・<a class="item" href="storage.html#external_storage"><img class="ic" src="../assets/icons/refinedstorage__external_storage.png" alt="" loading="lazy"><span>外部ストレージ器</span></a>・<a class="item" href="autocrafting.html#autocrafter"><img class="ic" src="../assets/icons/refinedstorage__autocrafter.png" alt="" loading="lazy"><span>オートクラフター</span></a> を、UtilityCraft の機械（クラッシャー・エレクトロプレス・焼却炉など）にも向けられます。
+                    機械の入力スロットに入れ、出力スロットから取り出します。UtilityCraft の面ごとの設定（入力だけ・出力だけ・なし）にも従います。</p>
+                    <ul>
+                        <li><b>機械でオートクラフト</b>: パターングリッドの「かまどなど」で処理パターンを作り（例: クラッシャーなら 入力 丸石 → 出力 砂利）、機械に向けたオートクラフターに入れます。機械そのものには、UtilityCraft の発電機からエネルギーケーブルで電気を送ってください。
+                            できた物は、機械に向けたインポーターで取り込みます（RS2 と同じ組み方）。</li>
+                        <li><b>Refined Storage 統合版 1.1.2</b> 以降で使えます（UtilityCraft 3.6.3 で確認）。</li>
+                        <li>機械のスロットは、機械を置いたときに UtilityCraft が知らせる設定から読みます。Refined Storage を入れる前から置いてあった機械は、一度壊して置き直すか、面の設定を一度変えてください。</li>
+                    </ul></section><p class="next"><a href="faq.html">困ったとき →</a></p><footer>このサイトはアドオンのファイルから生成されています。
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</footer></main><div id="mc-tip" hidden></div><script>(function(){var t=document.getElementById("mc-tip"),cur=null;
+function place(e){var x=e.clientX+14,y=e.clientY-26,w=t.offsetWidth,h=t.offsetHeight;
+if(x+w>innerWidth-4)x=e.clientX-w-10;if(y<4)y=e.clientY+18;if(y+h>innerHeight-4)y=innerHeight-h-4;t.style.left=x+"px";t.style.top=y+"px";}
+document.addEventListener("mouseover",function(e){var el=e.target.closest&&e.target.closest("[data-tip]");if(el===cur)return;cur=el;
+if(!el){t.hidden=true;return;}t.textContent="";el.getAttribute("data-tip").split("\n").forEach(function(l,i){var d=document.createElement("div");d.textContent=l;if(i)d.className="lore";t.appendChild(d);});t.hidden=false;place(e);});
+document.addEventListener("mousemove",function(e){if(cur)place(e);});
+document.addEventListener("scroll",function(){t.hidden=true;cur=null;},true);})();</script></body></html>
